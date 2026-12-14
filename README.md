@@ -42,7 +42,7 @@ Hover a tile to watch it move, save what you love, download it in **4K** — one
 <a href="#-see-it-in-action">See it in action</a> ·
 <a href="#-tech-stack">Tech stack</a> ·
 <a href="#-quick-start">Quick start</a> ·
-<a href="#-keyboard-shortcuts">Shortcuts</a> ·
+<a href="#%EF%B8%8F-keyboard-shortcuts">Shortcuts</a> ·
 <a href="#-make-it-yours">Customize</a> ·
 <a href="#-faq">FAQ</a>
 </sub>
